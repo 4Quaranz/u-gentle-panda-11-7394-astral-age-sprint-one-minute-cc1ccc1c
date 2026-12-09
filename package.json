@@ -1,0 +1,1 @@
+{"dependencies":{"@remotion/cli":"4.0.545","react":"19.3.1","react-dom":"19.3.1","remotion":"4.0.545"},"name":"astral-age-sprint","private":true,"scripts":{"render":"remotion render AstralAgeVideo out/astral-age-silent.mp4 --overwrite"},"type":"module","version":"1.0.0"}
